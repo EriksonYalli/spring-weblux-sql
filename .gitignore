@@ -1,0 +1,9 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/dev.properties
+/test.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.class
